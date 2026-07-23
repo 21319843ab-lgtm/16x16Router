@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.sv text eol=lf
+*.svh text eol=lf
+*.f text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary

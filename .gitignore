@@ -1,0 +1,44 @@
+# Simulation outputs
+build/
+sim/build/
+obj_dir/
+sim/obj_dir/
+annotated/
+sim/annotated/
+reports/
+sim/reports/
+cov_work/
+*.vvp
+*.vcd
+*.fst
+*.wlf
+*.log
+*.jou
+*.wdb
+*.pb
+coverage.dat
+coverage.info
+coverage_summary.txt
+transcript
+simv
+simv.daidir/
+csrc/
+ucli.key
+
+# Tool/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Python helpers
+__pycache__/
+*.pyc
+
+# Archives generated locally
+*.zip
+*.tar
+*.tar.gz
